@@ -4,7 +4,7 @@ go 1.27.3
 
 require (
 	github.com/codefly-dev/core v0.19.4
-	google.golang.org/grpc v1.84.0
+	google.golang.org/grpc v1.85.0
 	gopkg.in/yaml.v3 v3.0.1
 )
 
